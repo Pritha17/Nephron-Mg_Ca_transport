@@ -845,7 +845,7 @@ def read_params(cell,filename,j):
                         newTransp.act = 0.5*value/(href*Cref)
                     if cell.segment == 'DCT':
                         if newTransp.type == 'NCC' or newTransp.type == 'NaKATPase' or newTransp.type == 'ENaC':
-                            newTransp.act == 0.5*value/(href*Cref)
+                            newTransp.act = 0.5*value/(href*Cref)
                 
                 if cell.inhib == 'SGLT2':
                     if newTransp.type == 'SGLT2':
